@@ -1,0 +1,180 @@
+%% start of file `template.tex'.
+%% Copyright 2006-2015 Xavier Danaux (xdanaux@gmail.com), 2020-2024 moderncv maintainers (github.com/moderncv).
+%
+% This work may be distributed and/or modified under the
+% conditions of the LaTeX Project Public License version 1.3c,
+% available at http://www.latex-project.org/lppl/.
+
+
+\documentclass[11pt,a4paper,sans]{moderncv}        % possible options include font size ('10pt', '11pt' and '12pt'), paper size ('a4paper', 'letterpaper', 'a5paper', 'legalpaper', 'executivepaper' and 'landscape') and font family ('sans' and 'roman')
+
+\moderncvcolor{burgundy}                           % color options 'black', 'blue' (default), 'burgundy', 'green', 'grey', 'orange', 'purple' and 'red'; for contemporary style use 'cerulean'
+% moderncv themes
+\moderncvstyle[]{banking}                     % style options are 'casual' (default), 'classic', 'banking', 'oldstyle', 'fancy' and 'contemporary'
+% the 'contemporary' style optionally takes the `qr` (default) or `noqr` options
+%\renewcommand{\familydefault}{\sfdefault}         % to set the default font; use '\sfdefault' for the default sans serif font, '\rmdefault' for the default roman one, or any tex font name
+%\nopagenumbers{}                                  % uncomment to suppress automatic page numbering for CVs longer than one page
+
+% adjust the page margins
+\usepackage[hmargin=0.5in,vmargin=10pt]{geometry}                  % the 'contemporary' style looks better with reduced margins; uncomment the line below for increased margin
+%\usepackage[scale=0.75]{geometry}
+%\setlength{\hintscolumnwidth}{3cm}                % if you want to change the width of the column with the dates
+%\setlength{\makecvheadnamewidth}{10cm}            % for the 'classic' style, if you want to force the width allocated to your name and avoid line breaks. be careful though, the length is normally calculated to avoid any overlap with your personal info; use this at your own typographical risks...
+%\setlength{\listitemsymbolspace}{10pt}            % set custom spacing between list symbol and text item (influences \cvlistitem and \cvlistdoubleitem)
+
+% the 'contemporary' style allows to append additional elements to the head background; uncomment and customize if needed
+%\def\@moderncvheadBackground{
+%}
+
+% font loading
+% for luatex and xetex, do not use inputenc and fontenc
+% see https://tex.stackexchange.com/a/496643
+\ifxetexorluatex
+  \usepackage{fontspec}
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Ligatures=TeX}
+  \setmainfont{Latin Modern Roman}
+  \setsansfont{Latin Modern Sans}
+  \setmonofont{Latin Modern Mono}
+  \setmathfont{Latin Modern Math}
+
+  % you may also consider Fira Sans Light for a extra modern look
+  %\setsansfont[ItalicFont={Fira Sans Light Italic},%
+  %           BoldFont={Fira Sans},%
+  %           BoldItalicFont={Fira Sans Italic}]%
+  %           {Fira Sans Light}%
+\else
+  \usepackage[utf8]{inputenc}
+  \usepackage[T1]{fontenc}
+  \usepackage{lmodern}
+\fi
+
+% document language
+\usepackage[english]{babel}  % FIXME: using spanish breaks moderncv
+
+% personal data
+\name{}{Benjamin Moldstad}
+%\born{6 June 1994}                                 % optional, remove / comment the line if not wanted
+%\address{1105 West 8th Street}{Yankton, South Dakota 57078}{United States}% optional, remove / comment the line if not wanted; the "postcode city" and "country" arguments can be omitted or provided empty
+\phone[mobile]{(507)-381-6755}                   % optional, remove / comment the line if not wanted; the optional "type" of the phone can be "mobile" (default), "fixed" or "fax"
+\email{bmoldstad.math@gmail.com}                               % optional, remove / comment the line if not wanted
+\homepage{bmoldy.github.io}                         % optional, remove / comment the line if not wanted
+
+% Social icons
+\social[linkedin]{benjamin-moldstad}                        % optional, remove / comment the line if not wanted
+
+\social[github]{bmoldy}                              % optional, remove / comment the line if not wanted
+
+
+% bibliography adjustments (only useful if you make citations in your resume, or print a list of publications using BibTeX)
+%   to show numerical labels in the bibliography (default is to show no labels)
+%\makeatletter\renewcommand*{\bibliographyitemlabel}{\@biblabel{\arabic{enumiv}}}\makeatother
+\renewcommand*{\bibliographyitemlabel}{[\arabic{enumiv}]}
+%   to redefine the bibliography heading string ("Publications")
+%\renewcommand{\refname}{Articles}
+
+% bibliography with multiple entries
+%\usepackage{multibib}
+%\newcites{book,misc}{{Books},{Others}}
+%----------------------------------------------------------------------------------
+%            content
+%----------------------------------------------------------------------------------
+\begin{document}
+%\begin{CJK*}{UTF8}{gbsn}                          % to typeset your resume in Chinese using CJK
+%-----       resume       ---------------------------------------------------------
+\makecvtitle
+
+\section{Education}  % for 'contemporary' style use optional argument for displaying an icon, e.g. \section[\faGraduationCap]{Education}
+\cventry{2020--2024}{PhD Mathematics}{Montana State University}{Bozeman MT}{}{}  % arguments 3 to 6 can be left empty
+\cventry{2017--2019}{MS Mathematics}{Montana State University}{Bozeman MT}{}{}
+\cventry{2012--2016}{BA Mathematics}{Bethany Lutheran College}{Mankato MN}{}{}
+
+\section{Work Experience}
+\cventry{2024--Present}{Assistant Professor of Mathematics}{Mount Marty University}{Yankton SD}{}{}
+\cventry{2017--2020}{Graduate Teaching/Research Assistant}{Montana State University}{Bozeman MT}{}{}
+
+\section{PhD Dissertation}
+\cvitem{Title}{\emph{Actions of the Circle Group on Presentable-Stable $\infty$-Categories}}
+\cvitem{Advisor}{Dr David Ayala}
+\cvitem{Description}{The main result characterizes linear circle actions. Specifically, in a stable $\infty$-category, a circle action on an object is a degree $1$ operator $\partial$ with an identification of $\partial^2$ with the Hopf element. Other results lay the groundwork for identifying the Morita-type of Reedy categories.}
+
+\section{Classes Taught}
+\cvitemwithcomment{MTH 125}{Elements of Applied Mathematics}{Mount Marty University}
+\cvitemwithcomment{MTH 151}{College Algebra}{Mount Marty University}
+\cvitemwithcomment{MTH 180}{Precalculus}{Mount Marty University}
+\cvitemwithcomment{MTH 210}{Calculus II}{Mount Marty University}
+\cvitemwithcomment{MTH 303}{Non Euclidean Geometry}{Mount Marty University}
+\cvitemwithcomment{MTH 355}{Linear Algebra}{Mount Marty University}
+\cvitemwithcomment{MTH 375}{Methods in Numerical Analysis}{Mount Marty University}
+\cvitemwithcomment{M 151}{Precalculus}{Montana State University}
+\cvitemwithcomment{M 161}{Survey of Calculus}{Montana State University}
+\cvitemwithcomment{M 171}{Calculus I}{Montana State University}
+\subsection{Clases Assisted}
+\cvitemwithcomment{M 172}{Calculus II}{Montana State University}
+\cvitemwithcomment{M 333}{Linear Algebra}{Montana State University}
+\cvitemwithcomment{M 511}{General Topology}{Montana State University}
+\cvitemwithcomment{M 512}{Algebraic Topology}{Montana State University}
+
+\section{Invited Seminar Presentations}
+
+\cvitemwithcomment{2025}{Bott Periodicity via the Dold-Thom Theorem }{Augustana University}
+\cvitemwithcomment{2024}{Circle Actions and Stratifications }{University of Montana}
+\cvitemwithcomment{2021}{Morse Theory and the Euler Characteristic}{Augustana University}
+
+\newpage
+
+\makecvtitle
+
+\section{Conferences Attended}
+\cvitemwithcomment{2024}{Symplectic Paradise }{Montana State University}
+\cvitemwithcomment{2022}{Homotopical Methods in Fixed Point Theory}{University of Colorado}
+\cvitemwithcomment{2020}{Higher Categories and Categorificaiton}{Mathematical Sciences and Research Institute (MSRI)}
+
+\section{University Service}
+
+\cvitemwithcomment{2024--Present}{Teaching and Learning with Technology}{Mount Marty University}
+\cvitemwithcomment{2025--Present}{Faculty Salary and Benefits}{Mount Marty University}
+
+\section{Academic Services}
+
+\cvitemwithcomment{2019--2024}{Directed Reading Mentor}{Montana State University}
+\vspace{5pt}
+\begin{itemize}
+    \item Paired with an undergraduate mathematics student and read through a mathematics book on various topics. 
+ Topics covered included Linear Algebra, Knot Theory, Topology, Category Theory, Clifford Algebras.
+\end{itemize}
+\vspace{5pt}
+
+\cvitemwithcomment{2017--2019}{Math and Learning Center Tutor}{Montana State University}
+
+\section{Awards}
+\cvitemwithcomment{2018}{Outstanding Graduate Teaching Assistant}{Montana State University}
+
+\clearpage
+%-----       letter       ---------------------------------------------------------
+% recipient data
+%\recipient{Company Recruitment team}{Company, Inc.\\123 somestreet\\some city}
+%\date{January 01, 1984}
+%\subject{Job application}
+%\opening{Dear Sir or Madam,}
+%\closing{Yours faithfully,}
+%\enclosure[Attached]{curriculum vit\ae{}}          % use an optional argument to use a string other than "Enclosure", or redefine \enclname
+%\makelettertitle
+
+%Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis ullamcorper neque sit amet lectus facilisis sed luctus nisl iaculis. Vivamus at neque arcu, sed tempor quam. Curabitur pharetra tincidunt tincidunt. Morbi volutpat feugiat mauris, quis tempor neque vehicula volutpat. Duis tristique justo vel massa fermentum accumsan. Mauris ante elit, feugiat vestibulum tempor eget, eleifend ac ipsum. Donec scelerisque lobortis ipsum eu vestibulum. Pellentesque vel massa at felis accumsan rhoncus.
+
+%Suspendisse commodo, massa eu congue tincidunt, elit mauris pellentesque orci, cursus tempor odio nisl euismod augue. Aliquam adipiscing nibh ut odio sodales et pulvinar tortor laoreet. Mauris a accumsan ligula. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Suspendisse vulputate sem vehicula ipsum varius nec tempus dui dapibus. Phasellus et est urna, ut auctor erat. Sed tincidunt odio id odio aliquam mattis. Donec sapien nulla, feugiat eget adipiscing sit amet, lacinia ut dolor. Phasellus tincidunt, leo a fringilla consectetur, felis diam aliquam urna, vitae aliquet lectus orci nec velit. Vivamus dapibus varius blandit.
+
+%Duis sit amet magna ante, at sodales diam. Aenean consectetur porta risus et sagittis. Ut interdum, enim varius pellentesque tincidunt, magna libero sodales tortor, ut fermentum nunc metus a ante. Vivamus odio leo, tincidunt eu luctus ut, sollicitudin sit amet metus. Nunc sed orci lectus. Ut sodales magna sed velit volutpat sit amet pulvinar diam venenatis.
+
+%Albert Einstein discovered that $e=mc^2$ in 1905.
+
+%\[ e=\lim_{n \to \infty} \left(1+\frac{1}{n}\right)^n \]
+
+%\makeletterclosing
+
+%\clearpage\end{CJK*}                              % if you are typesetting your resume in Chinese using CJK; the \clearpage is required for fancyhdr to work correctly with CJK, though it kills the page numbering by making \lastpage undefined
+\end{document}
+
+
+%% end of file `template.tex'.
